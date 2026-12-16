@@ -4,7 +4,7 @@ export const company = {
   jurisdiction: "England and Wales",
   number: "17130197",
   vat: "GB 517 4493 78",
-  registeredOffice: null as string | null,
+  registeredOffice: "10 Idmiston Road, London, SE27 9HG",
   email: "max.s@tesserasolutions.co.uk",
   url: "https://tesserasolutions.co.uk",
   description:

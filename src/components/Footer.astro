@@ -11,9 +11,7 @@ const year = new Date().getFullYear();
       Registered in {company.jurisdiction}, company number {company.number}
     </p>
     <p>VAT number {company.vat}</p>
-    {company.registeredOffice !== null && (
-      <p>Registered office: {company.registeredOffice}</p>
-    )}
+    <p>Registered office: {company.registeredOffice}</p>
   </div>
   <div class="links">
     <a href={mailto}>{company.email}</a>

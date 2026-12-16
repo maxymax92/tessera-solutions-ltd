@@ -40,7 +40,3 @@ DNS at the registrar:
 | `www` | `CNAME` | `maxymax92.github.io` |
 
 Verify the domain under the GitHub account's Pages settings first, so nobody else can claim it.
-
-## Owed
-
-- The registered office. Set `registeredOffice` in `src/site.ts` and the footer shows it.
